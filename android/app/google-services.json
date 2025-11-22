@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "258842805220",
+    "project_id": "sia-flutter-9f3b5",
+    "storage_bucket": "sia-flutter-9f3b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:258842805220:android:105846e764d1f20eaabdf1",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAipAVS3-xq26Nt_tMUBlhJscQ9e8hLc-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
